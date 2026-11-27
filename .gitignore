@@ -1,0 +1,5 @@
+vep_data/
+*.sif
+*.simg
+*.log
+.DS_Store
